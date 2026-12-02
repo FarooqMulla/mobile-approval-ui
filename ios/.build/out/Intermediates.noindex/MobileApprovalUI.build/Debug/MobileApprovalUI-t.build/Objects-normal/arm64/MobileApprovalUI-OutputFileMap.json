@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/MobileApprovalUI-primary.dia",
+    "emit-module-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/MobileApprovalUI-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/MobileApprovalUI-primary-emit-module.dia",
+    "pch" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/MobileApprovalUI-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/MobileApprovalUI-primary.swiftdeps"
+  },
+  "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/Sources/MobileApprovalUI/ApprovalViewsAuditAndAccessibility.swift" : {
+    "const-values" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/ApprovalViewsAuditAndAccessibility.swiftconstvalues",
+    "dependencies" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/ApprovalViewsAuditAndAccessibility.d",
+    "diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/ApprovalViewsAuditAndAccessibility.dia",
+    "index-unit-output-path" : "/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/ApprovalViewsAuditAndAccessibility.o",
+    "llvm-bc" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/ApprovalViewsAuditAndAccessibility.bc",
+    "object" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/ApprovalViewsAuditAndAccessibility.o",
+    "swift-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/ApprovalViewsAuditAndAccessibility.swiftdeps",
+    "swiftmodule" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/ApprovalViewsAuditAndAccessibility~partial.swiftmodule"
+  },
+  "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/Sources/MobileApprovalUI/MobileApprovalUI.swift" : {
+    "const-values" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/MobileApprovalUI.swiftconstvalues",
+    "dependencies" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/MobileApprovalUI.d",
+    "diagnostics" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/MobileApprovalUI.dia",
+    "index-unit-output-path" : "/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/MobileApprovalUI.o",
+    "llvm-bc" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/MobileApprovalUI.bc",
+    "object" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/MobileApprovalUI.o",
+    "swift-dependencies" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/MobileApprovalUI.swiftdeps",
+    "swiftmodule" : "/Users/farooqmulla/workspace/personal/mobile-approval-ui/ios/.build/out/Intermediates.noindex/MobileApprovalUI.build/Debug/MobileApprovalUI-t.build/Objects-normal/arm64/MobileApprovalUI~partial.swiftmodule"
+  }
+}

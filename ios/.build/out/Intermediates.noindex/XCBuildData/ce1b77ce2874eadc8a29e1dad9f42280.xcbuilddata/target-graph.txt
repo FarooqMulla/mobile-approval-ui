@@ -1,0 +1,11 @@
+Target dependency graph (4 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'MobileApprovalUITests-product' in project 'MobileApprovalUI'
+➜ Dependency on target 'MobileApprovalUITests-product' in project 'MobileApprovalUI' via transitive dependency through 'MobileApprovalUITests-test-runner'
+➜ Explicit dependency on target 'MobileApprovalUI-product' in project 'MobileApprovalUI'
+➜ Explicit dependency on target 'MobileApprovalUI' in project 'MobileApprovalUI'
+Target 'MobileApprovalUI-product' in project 'MobileApprovalUI'
+➜ Explicit dependency on target 'MobileApprovalUI' in project 'MobileApprovalUI'
+Target 'MobileApprovalUITests-product' in project 'MobileApprovalUI'
+➜ Explicit dependency on target 'MobileApprovalUI' in project 'MobileApprovalUI'
+Target 'MobileApprovalUI' in project 'MobileApprovalUI' (no dependencies)
