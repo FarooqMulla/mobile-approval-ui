@@ -1,4 +1,0 @@
-module MobileApprovalUI {
-header "MobileApprovalUI-Swift.h"
-export *
-}
